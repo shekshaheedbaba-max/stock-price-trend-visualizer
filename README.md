@@ -1,6 +1,7 @@
 ﻿# Stock Price Trend Visualizer
 
 Interactive financial analytics dashboard built with **Python**, **Streamlit**, **Plotly**, and **yfinance** to analyze NSE (`.NS`), BSE (`.BO`), and global equities in real time.
+TO ACCESS THE APP - https://stock-price-trend-visualizer-bax76lqpbcrudgcwpdqyiw.streamlit.app/
 
 ## Features
 - **Interactive Candlestick Charts (OHLC):** Zoom, pan, and inspect daily prices with automatic currency detection (`₹` / `$`).
